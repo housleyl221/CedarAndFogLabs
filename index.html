@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cedar and Fog Labs — Home Organization Software</title>
-  <meta name="description" content="Cedar and Fog Labs builds thoughtful tools around home, lifestyle, and travel. Try Settlewood, our AI-powered app that helps you tidy your home one room at a time, and Chickadee, our camping gear and meal planner (coming soon).">
+  <meta name="description" content="Cedar and Fog Labs builds thoughtful tools around home, lifestyle, and travel. Try Settlewood, our AI-powered app that helps you tidy your home one room at a time, and Chickadee, our camping gear and meal planner.">
   <link rel="canonical" href="https://cedarandfoglabs.com/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌲</text></svg>">
 
@@ -12,13 +12,13 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cedarandfoglabs.com/">
   <meta property="og:title" content="Cedar and Fog Labs — Home Organization Software">
-  <meta property="og:description" content="Makers of Settlewood, our AI-powered home-tidying app, and Chickadee, our camping gear and meal planner (coming soon).">
+  <meta property="og:description" content="Makers of Settlewood, our AI-powered home-tidying app, and Chickadee, our camping gear and meal planner.">
   <meta property="og:image" content="https://cedarandfoglabs.com/og-image.jpg">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cedar and Fog Labs — Home Organization Software">
-  <meta name="twitter:description" content="Makers of Settlewood, our AI-powered home-tidying app, and Chickadee, our camping gear and meal planner (coming soon).">
+  <meta name="twitter:description" content="Makers of Settlewood, our AI-powered home-tidying app, and Chickadee, our camping gear and meal planner.">
   <meta name="twitter:image" content="https://cedarandfoglabs.com/og-image.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -247,22 +247,6 @@
       50% { opacity: 0.35; }
     }
 
-    .soon-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: "DM Sans", sans-serif;
-      font-size: 0.65rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--ch-cedar-dark);
-      background: rgba(217,164,65,0.14);
-      padding: 4px 10px;
-      border-radius: 99px;
-      border: 1px solid rgba(160,106,63,0.18);
-    }
-
     /* --- Chickadee card accents --- */
     .product-card.chickadee::before {
       background: linear-gradient(90deg, var(--ch-cedar), var(--ch-accent), var(--ch-cedar));
@@ -286,6 +270,19 @@
 
     .product-card.chickadee .card-cta-btn:focus-visible {
       outline-color: var(--ch-navy);
+    }
+
+    /* The Live pill is built in Settlewood's sage, so the Chickadee card has to
+       restate it in navy — otherwise the one element on the card wearing the
+       other product's color is the badge announcing this product shipped. */
+    .product-card.chickadee .live-badge {
+      color: var(--ch-navy);
+      background: rgba(36,64,94,0.09);
+      border-color: rgba(36,64,94,0.14);
+    }
+
+    .product-card.chickadee .live-dot {
+      background: var(--ch-navy);
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -452,7 +449,7 @@
     "description": "Camping gear and meal planner that helps you plan gear and meals for every trip.",
     "offers": {
       "@type": "Offer",
-      "availability": "https://schema.org/PreOrder"
+      "availability": "https://schema.org/InStock"
     },
     "creator": {
       "@type": "Organization",
@@ -505,7 +502,10 @@
     <div class="product-card chickadee">
       <div class="card-header">
         <span class="card-title">Chickadee</span>
-        <span class="soon-badge">Coming soon</span>
+        <span class="live-badge">
+          <span class="live-dot" aria-hidden="true"></span>
+          Live
+        </span>
       </div>
       <p class="card-subtitle">Camping Gear &amp; Meal Planner</p>
       <p class="card-description">
@@ -514,6 +514,12 @@
       <div class="card-cta-row">
         <a class="card-cta-btn" href="https://chickadeecamping.com" target="_blank" rel="noopener">
           Learn more
+        </a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6787473490" target="_blank" rel="noopener">
+          <img src="app-store-badge.svg" alt="Download on the App Store" width="132" height="44">
+        </a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.chickadee.camp" target="_blank" rel="noopener">
+          <img src="google-play-badge.svg" alt="Get it on Google Play" width="148" height="44">
         </a>
       </div>
     </div>
