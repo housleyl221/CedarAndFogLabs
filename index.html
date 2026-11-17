@@ -45,6 +45,8 @@
       --ch-accent: #d9a441;
       --ch-navy: #24405e;
       --ch-navy-dark: #182d43;
+      --hz-berry: #6E2348;
+      --hz-ocean: #0369A1;
       --cedar: #8b5e3c;
       --cedar-light: #a47551;
       --cream: #faf8f4;
@@ -285,6 +287,30 @@
       background: var(--ch-navy);
     }
 
+    /* --- Hazelberry card accents (the app's berry and ocean blue) --- */
+    .product-card.hazelberry::before {
+      background: linear-gradient(90deg, var(--hz-berry), var(--hz-ocean), var(--hz-berry));
+    }
+
+    .product-card.hazelberry .card-title {
+      color: var(--hz-berry);
+    }
+
+    .product-card.hazelberry .card-subtitle {
+      color: var(--hz-ocean);
+    }
+
+    /* Not live yet: the same pill, in berry, with no pulsing dot (the dot means shipped). */
+    .product-card.hazelberry .live-badge {
+      color: var(--hz-berry);
+      background: rgba(110,35,72,0.08);
+      border-color: rgba(110,35,72,0.14);
+    }
+
+    .product-card.hazelberry .card-description {
+      margin-bottom: 0;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .live-dot {
         animation: none;
@@ -522,6 +548,17 @@
           <img src="google-play-badge.svg" alt="Get it on Google Play" width="148" height="44">
         </a>
       </div>
+    </div>
+
+    <div class="product-card hazelberry">
+      <div class="card-header">
+        <span class="card-title">Hazelberry</span>
+        <span class="live-badge">Coming soon</span>
+      </div>
+      <p class="card-subtitle">Find your balance</p>
+      <p class="card-description">
+        Take a clearer look at how you&rsquo;ve been living. Hazelberry shows what&rsquo;s filled your days and what&rsquo;s had little room lately, helps you choose what matters most to you, and suggests hobbies that fit.
+      </p>
     </div>
 
     <p class="email">
