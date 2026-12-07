@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cedar and Fog Labs — Home Organization Software</title>
-  <meta name="description" content="Cedar and Fog Labs builds thoughtful tools around home, lifestyle, and travel. Try Settlewood, our AI-powered app that helps you tidy your home one room at a time, and Chickadee, our camping gear and meal planner.">
+  <meta name="description" content="Cedar and Fog Labs builds thoughtful tools around home, lifestyle, and travel. Try Settlewood, our AI-powered app that helps you tidy your home one room at a time; Chickadee, our camping gear and meal planner; and Hazelberry, which helps you find your balance.">
   <link rel="canonical" href="https://cedarandfoglabs.com/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌲</text></svg>">
 
@@ -12,13 +12,13 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cedarandfoglabs.com/">
   <meta property="og:title" content="Cedar and Fog Labs — Home Organization Software">
-  <meta property="og:description" content="Makers of Settlewood, our AI-powered home-tidying app, and Chickadee, our camping gear and meal planner.">
+  <meta property="og:description" content="Makers of Settlewood, our AI-powered home-tidying app; Chickadee, our camping gear and meal planner; and Hazelberry, which helps you find your balance.">
   <meta property="og:image" content="https://cedarandfoglabs.com/og-image.jpg">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cedar and Fog Labs — Home Organization Software">
-  <meta name="twitter:description" content="Makers of Settlewood, our AI-powered home-tidying app, and Chickadee, our camping gear and meal planner.">
+  <meta name="twitter:description" content="Makers of Settlewood, our AI-powered home-tidying app; Chickadee, our camping gear and meal planner; and Hazelberry, which helps you find your balance.">
   <meta name="twitter:image" content="https://cedarandfoglabs.com/og-image.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,6 +47,7 @@
       --ch-navy-dark: #182d43;
       --hz-berry: #6E2348;
       --hz-ocean: #0369A1;
+      --hz-berry-dark: #521A36;
       --cedar: #8b5e3c;
       --cedar-light: #a47551;
       --cream: #faf8f4;
@@ -300,15 +301,27 @@
       color: var(--hz-ocean);
     }
 
-    /* Not live yet: the same pill, in berry, with no pulsing dot (the dot means shipped). */
+    .product-card.hazelberry .card-cta-btn {
+      background: var(--hz-berry);
+    }
+
+    .product-card.hazelberry .card-cta-btn:hover {
+      background: var(--hz-berry-dark);
+    }
+
+    .product-card.hazelberry .card-cta-btn:focus-visible {
+      outline-color: var(--hz-berry);
+    }
+
+    /* The Live pill restated in berry, as Chickadee's is in navy. */
     .product-card.hazelberry .live-badge {
       color: var(--hz-berry);
       background: rgba(110,35,72,0.08);
       border-color: rgba(110,35,72,0.14);
     }
 
-    .product-card.hazelberry .card-description {
-      margin-bottom: 0;
+    .product-card.hazelberry .live-dot {
+      background: var(--hz-berry);
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -484,6 +497,26 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Hazelberry",
+    "url": "https://hazelberry.app",
+    "sameAs": ["https://play.google.com/store/apps/details?id=com.selfimprovement"],
+    "applicationCategory": "LifestyleApplication",
+    "description": "Shows what's filled your days and what's had little room lately, helps you choose what matters most to you, and suggests hobbies that fit.",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock"
+    },
+    "creator": {
+      "@type": "Organization",
+      "name": "Cedar and Fog Labs",
+      "url": "https://cedarandfoglabs.com"
+    }
+  }
+  </script>
 </head>
 <body>
   <main class="content">
@@ -553,12 +586,23 @@
     <div class="product-card hazelberry">
       <div class="card-header">
         <span class="card-title">Hazelberry</span>
-        <span class="live-badge">Coming soon</span>
+        <span class="live-badge">
+          <span class="live-dot" aria-hidden="true"></span>
+          Live
+        </span>
       </div>
       <p class="card-subtitle">Find your balance</p>
       <p class="card-description">
         Take a clearer look at how you&rsquo;ve been living. Hazelberry shows what&rsquo;s filled your days and what&rsquo;s had little room lately, helps you choose what matters most to you, and suggests hobbies that fit.
       </p>
+      <div class="card-cta-row">
+        <a class="card-cta-btn" href="https://hazelberry.app" target="_blank" rel="noopener">
+          Learn more
+        </a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.selfimprovement" target="_blank" rel="noopener">
+          <img src="google-play-badge.svg" alt="Get it on Google Play" width="148" height="44">
+        </a>
+      </div>
     </div>
 
     <p class="email">
